@@ -59,7 +59,7 @@ The responsibility for the work stayed with me. I ran every piece of code myself
 
 All completed project notebooks are organized in my Google Drive portfolio folder.
 
-[View All Project Notebooks on Google Drive](https://drive.google.com/drive/folders/17nYiwMYbczqI89izVej5FemzUTUhIad3?usp=sharing)
+[Link to Project on Google](https://drive.google.com/drive/folders/17nYiwMYbczqI89izVej5FemzUTUhIad3?usp=sharing)
 
 ---
 
